@@ -1,4 +1,6 @@
-personal rice for athena OS using hyprland
+## Personal AthenaOS Hyprland rice | Custom dotfiles, Waybar, Kitty, Fastfetch & wallpapers.
+
+#### a functional Linux workflow, featuring custom configurations, terminal customization, and a personalized Waybar setup.
 
 ---
 
