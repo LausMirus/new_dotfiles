@@ -15,3 +15,8 @@ ___
 <p>
   <img align="center" src="img/fastfetch-kitty.png"
 </p>
+
+
+<p>
+Built for personal use, experimentation.
+</p>
